@@ -42,7 +42,7 @@ python -m venv .venv
 # macOS / Linux
 source .venv/bin/activate
 
-pip install "mcp[cli]" jupyterlab
+pip install -r requirements.txt
 jupyter lab learn_mcp.ipynb
 ```
 
